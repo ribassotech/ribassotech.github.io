@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:06+01:00",
+ "updated": "2026-11-29T11:32+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0BDQYGJK4",
+   "name": "Caricabatterie LCD agli ioni di litio, ricarica rapida intelligente, testina a 2 slot",
+   "price": 9.92,
+   "list_price": 15.99,
+   "discount": 38,
+   "cat": "ricarica",
+   "cat_label": "🔋 Accessori e ricarica",
+   "tag": "",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/619zerZTaOL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0BDQYGJK4?tag=ribassotech-21",
+   "ts": "2026-11-29T11:32+01:00",
+   "channel": "lora"
+  },
   {
    "asin": "B0HR3ZV9NS",
    "name": "Notebook 15,6 FHD, i5-6200U, 16 GB RAM, SSD 512 GB",
