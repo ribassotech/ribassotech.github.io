@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:00+01:00",
+ "updated": "2026-11-29T13:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -482,23 +482,6 @@
    "image": "https://m.media-amazon.com/images/I/71Fq37TeWhL._AC_SL1500_.jpg",
    "link": "https://www.amazon.it/dp/B0G6ZSPW57?tag=ribassotech-21",
    "ts": "2026-11-28T14:32+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0D6CGKYSR",
-   "name": "Hama Adattatore da USB-A a C, SuperSpeed Plus 10 Gbps, 2 porte, nero",
-   "price": 4.99,
-   "list_price": 7.27,
-   "discount": 31,
-   "cat": "ricarica",
-   "cat_label": "🔋 Accessori e ricarica",
-   "tag": "adattatori",
-   "deal": "low",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/41jNmDbepTL._AC_SL1100_.jpg",
-   "link": "https://www.amazon.it/dp/B0D6CGKYSR?tag=ribassotech-21",
-   "ts": "2026-11-28T12:32+01:00",
    "channel": "tech"
   }
  ]
