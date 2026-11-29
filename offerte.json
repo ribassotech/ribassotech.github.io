@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:00+01:00",
+ "updated": "2026-11-29T10:33+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0HR3ZV9NS",
+   "name": "Notebook 15,6 FHD, i5-6200U, 16 GB RAM, SSD 512 GB",
+   "price": 559.99,
+   "list_price": 1873.53,
+   "discount": 70,
+   "cat": "pc",
+   "cat_label": "💻 PC e notebook",
+   "tag": "notebook",
+   "deal": null,
+   "prime": false,
+   "coupon": "100,00€",
+   "image": "https://m.media-amazon.com/images/I/71rSqjRUNOL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0HR3ZV9NS?tag=ribassotech-21",
+   "ts": "2026-11-29T10:33+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0DJBQJJL1",
    "name": "Meliconi Flash Base, Cuffie Tv Wireless Bluetooth 5.3 e 75hr di Autonomia",
