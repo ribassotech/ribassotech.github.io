@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:33+01:00",
+ "updated": "2026-11-30T18:32+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B086NC5WJQ",
+   "name": "BTICINO SXG8002 Termostato WiFi 220v, Smarther2 with Netatmo",
+   "price": 119.99,
+   "list_price": 197.99,
+   "discount": 39,
+   "cat": "casa",
+   "cat_label": "🏠 Casa smart",
+   "tag": "termostato",
+   "deal": "min",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/61vDUbkhgHL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B086NC5WJQ?tag=ribassotech-21",
+   "ts": "2026-11-30T18:32+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0GS979QJZ",
    "name": "Lamshaw Compatibile con LILYGO T-Deck Plus Pellicola Protettiva, [Confezione da 6]",
