@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:33+01:00",
+ "updated": "2026-12-01T12:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -329,23 +329,6 @@
    "image": "https://m.media-amazon.com/images/I/41-PaHo6p7L._AC_SL1500_.jpg",
    "link": "https://www.amazon.it/dp/B0BQYP84QX?tag=ribassotech-21",
    "ts": "2026-11-30T12:33+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0CRDT4F7F",
-   "name": "COWAY Purificatore d'Aria Camera da Letto Casa, HEPA, Notte, AIRMEGA 100",
-   "price": 83.99,
-   "list_price": 149.99,
-   "discount": 44,
-   "cat": "casa",
-   "cat_label": "🏠 Casa smart",
-   "tag": "purificatore",
-   "deal": null,
-   "prime": false,
-   "coupon": "5,00€",
-   "image": "https://m.media-amazon.com/images/I/817s3dYeoZL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0CRDT4F7F?tag=ribassotech-21",
-   "ts": "2026-11-30T11:14+01:00",
    "channel": "tech"
   }
  ]
