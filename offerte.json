@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:06+01:00",
+ "updated": "2026-12-01T10:33+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0CXHNGDC1",
+   "name": "UGREEN Nexode Pro 130W Power Bank 20000mAh Caricatore Portatile USB C 100W",
+   "price": 57.7,
+   "list_price": 79.99,
+   "discount": 28,
+   "cat": "ricarica",
+   "cat_label": "🔋 Accessori e ricarica",
+   "tag": "powerbank",
+   "deal": "tempo",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/517mji2KCYL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0CXHNGDC1?tag=ribassotech-21",
+   "ts": "2026-12-01T10:33+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0H82G3QD4",
    "name": "2026 Cuffie Bluetooth Auricolari Bluetooth 5.4, HiFi Stereo Cuffie Wireless",
