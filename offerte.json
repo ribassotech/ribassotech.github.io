@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:32+01:00",
+ "updated": "2026-12-01T13:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -329,23 +329,6 @@
    "image": "https://m.media-amazon.com/images/I/71IXkzFPwHL._AC_SL1500_.jpg",
    "link": "https://www.amazon.it/dp/B0B7NTY2S6?tag=ribassotech-21",
    "ts": "2026-11-30T14:32+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0BQYP84QX",
-   "name": "Beghelli - Presa Smart Dom-e Schuko 10/16, Interruttore o WiFi, Timer Programmabile",
-   "price": 9.97,
-   "list_price": 14.9,
-   "discount": 33,
-   "cat": "casa",
-   "cat_label": "🏠 Casa smart",
-   "tag": "presasmart",
-   "deal": "low",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/41-PaHo6p7L._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0BQYP84QX?tag=ribassotech-21",
-   "ts": "2026-11-30T12:33+01:00",
    "channel": "tech"
   }
  ]
