@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:00+01:00",
+ "updated": "2026-12-02T13:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -74,23 +74,6 @@
    "image": "https://m.media-amazon.com/images/I/51nO+dAVpbL._AC_SL1500_.jpg",
    "link": "https://www.amazon.it/dp/B09JKYQ21Q?tag=ribassotech-21",
    "ts": "2026-12-01T14:33+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B01EFVDDH6",
-   "name": "Lenovo 300 Mouse Wireless Compatto, Sensore Ottico 1000 DPI, 2,4 GHz, Ambidestro",
-   "price": 7.99,
-   "list_price": 19.99,
-   "discount": 60,
-   "cat": "input",
-   "cat_label": "🖱 Mouse e tastiere",
-   "tag": "mouse",
-   "deal": "low",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/61H9oK3SJ3L._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B01EFVDDH6?tag=ribassotech-21",
-   "ts": "2026-12-01T12:32+01:00",
    "channel": "tech"
   }
  ]
