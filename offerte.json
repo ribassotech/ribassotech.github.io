@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:00+01:00",
+ "updated": "2026-12-03T17:32+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0BX8Q2MJP",
+   "name": "LILYGO T-Display-S3 ESP32-S3 1.9\" ST7789 LCD Display TTGO Development",
+   "price": 17.0,
+   "list_price": 22.0,
+   "discount": 23,
+   "cat": "maker",
+   "cat_label": "🛠 Maker e LoRa",
+   "tag": "lora",
+   "deal": "min",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/51cEOH0Gr8L._AC_SL1000_.jpg",
+   "link": "https://www.amazon.it/dp/B0BX8Q2MJP?tag=ribassotech-21",
+   "ts": "2026-12-03T17:32+01:00",
+   "channel": "lora"
+  },
   {
    "asin": "B0D5BC6Z1R",
    "name": "Gaggia Macchina da Caffè Espresso Manuale Espresso Style Red EG2111/03 Serbatoio 1.2 Lt.",
