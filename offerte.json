@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:32+01:00",
+ "updated": "2026-12-03T16:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -500,23 +500,6 @@
    "link": "https://www.amazon.it/dp/B07QXQ1QHY?tag=ribassotech-21",
    "ts": "2026-12-02T17:32+01:00",
    "channel": "lora"
-  },
-  {
-   "asin": "B0FLF3KWWB",
-   "name": "Cellularline Caricabatterie da Rete 65W con Cavo Retrattile USB-C 90cm, Tecnologia GaN",
-   "price": 22.99,
-   "list_price": 44.95,
-   "discount": 49,
-   "cat": "smartphone",
-   "cat_label": "📱 Smartphone",
-   "tag": "",
-   "deal": "min",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/61vXqGcy82L._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0FLF3KWWB?tag=ribassotech-21",
-   "ts": "2026-12-02T15:31+01:00",
-   "channel": "tech"
   }
  ]
 }
