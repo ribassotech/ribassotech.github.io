@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:00+01:00",
+ "updated": "2026-12-04T00:05+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0DF2XXNK7",
+   "name": "roborock Originale Detergente per Pavimenti 480ml, Diluizione 1:200",
+   "price": 18.99,
+   "list_price": null,
+   "discount": null,
+   "cat": "casa",
+   "cat_label": "🏠 Casa smart",
+   "tag": "",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/61V3thkkOGL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0DF2XXNK7?tag=ribassotech-21",
+   "ts": "2026-12-04T00:05+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0HKWG15PW",
    "name": "Proiettore 4K [Compatibile con Netflix]1000ANSI Auto Focus/Keystone",
