@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:00+01:00",
+ "updated": "2026-12-04T13:21+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0B1HVBX8C",
+   "name": "De'Longhi Magnifica S ECAM22.112.B, Macchina Caffè Automatica, Montalatte Manuale",
+   "price": 309.9,
+   "list_price": 399.9,
+   "discount": 23,
+   "cat": "cucina",
+   "cat_label": "🍳 Elettrodomestici cucina",
+   "tag": "caffe",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/51d2ria+1JL._AC_SL1000_.jpg",
+   "link": "https://www.amazon.it/dp/B0B1HVBX8C?tag=ribassotech-21",
+   "ts": "2026-12-04T13:21+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0DF2XXNK7",
    "name": "roborock Originale Detergente per Pavimenti 480ml, Diluizione 1:200",
