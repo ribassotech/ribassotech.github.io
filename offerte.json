@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:00+01:00",
+ "updated": "2026-12-04T17:33+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0D8HWBYVF",
+   "name": "RUNCCI-YUN 4pcs 6V 100mA 90X60mm Mini Pannelli solari ， epossidico Pannello，Pannello",
+   "price": 10.99,
+   "list_price": 7136.36,
+   "discount": 100,
+   "cat": "pc",
+   "cat_label": "💻 PC e notebook",
+   "tag": "notebook",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/71qSrS361mL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0D8HWBYVF?tag=ribassotech-21",
+   "ts": "2026-12-04T17:33+01:00",
+   "channel": "lora"
+  },
   {
    "asin": "B0B1HVBX8C",
    "name": "De'Longhi Magnifica S ECAM22.112.B, Macchina Caffè Automatica, Montalatte Manuale",
@@ -415,23 +432,6 @@
    "link": "https://www.amazon.it/dp/B0H631G1JP?tag=ribassotech-21",
    "ts": "2026-12-03T18:32+01:00",
    "channel": "tech"
-  },
-  {
-   "asin": "B0BX8Q2MJP",
-   "name": "LILYGO T-Display-S3 ESP32-S3 1.9\" ST7789 LCD Display TTGO Development",
-   "price": 17.0,
-   "list_price": 22.0,
-   "discount": 23,
-   "cat": "maker",
-   "cat_label": "🛠 Maker e LoRa",
-   "tag": "lora",
-   "deal": "min",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/51cEOH0Gr8L._AC_SL1000_.jpg",
-   "link": "https://www.amazon.it/dp/B0BX8Q2MJP?tag=ribassotech-21",
-   "ts": "2026-12-03T17:32+01:00",
-   "channel": "lora"
   }
  ]
 }
