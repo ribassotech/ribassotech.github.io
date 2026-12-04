@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:00+01:00",
+ "updated": "2026-12-04T15:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -432,23 +432,6 @@
    "link": "https://www.amazon.it/dp/B0BX8Q2MJP?tag=ribassotech-21",
    "ts": "2026-12-03T17:32+01:00",
    "channel": "lora"
-  },
-  {
-   "asin": "B0D5BC6Z1R",
-   "name": "Gaggia Macchina da Caffè Espresso Manuale Espresso Style Red EG2111/03 Serbatoio 1.2 Lt.",
-   "price": 102.49,
-   "list_price": 159.0,
-   "discount": 36,
-   "cat": "cucina",
-   "cat_label": "🍳 Elettrodomestici cucina",
-   "tag": "caffe",
-   "deal": null,
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/61T4-dn+HsL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0D5BC6Z1R?tag=ribassotech-21",
-   "ts": "2026-12-03T14:32+01:00",
-   "channel": "tech"
   }
  ]
 }
