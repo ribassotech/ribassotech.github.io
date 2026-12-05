@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:00+01:00",
+ "updated": "2026-12-05T18:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -160,23 +160,6 @@
    "link": "https://www.amazon.it/dp/B0G4M3HMGJ?tag=ribassotech-21",
    "ts": "2026-12-04T18:32+01:00",
    "channel": "tech"
-  },
-  {
-   "asin": "B0D8HWBYVF",
-   "name": "RUNCCI-YUN 4pcs 6V 100mA 90X60mm Mini Pannelli solari ， epossidico Pannello，Pannello",
-   "price": 10.99,
-   "list_price": 7136.36,
-   "discount": 100,
-   "cat": "pc",
-   "cat_label": "💻 PC e notebook",
-   "tag": "notebook",
-   "deal": null,
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/71qSrS361mL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0D8HWBYVF?tag=ribassotech-21",
-   "ts": "2026-12-04T17:33+01:00",
-   "channel": "lora"
   }
  ]
 }
