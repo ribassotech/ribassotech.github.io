@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:00+01:00",
+ "updated": "2026-12-05T19:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -142,23 +142,6 @@
    "image": "https://m.media-amazon.com/images/I/61DtkKhk6YL._AC_UL320_.jpg",
    "link": "https://www.amazon.it/dp/B0BPZSRTZV?tag=ribassotech-21",
    "ts": "2026-12-04T21:54+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0G4M3HMGJ",
-   "name": "GNCC Telecamera WiFi Esterna Senza Fili 2K 4MP con Pannello Solare",
-   "price": 21.84,
-   "list_price": 40.99,
-   "discount": 47,
-   "cat": "casa",
-   "cat_label": "🏠 Casa smart",
-   "tag": "telecamera",
-   "deal": "tempo",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/71+1IuK52bL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0G4M3HMGJ?tag=ribassotech-21",
-   "ts": "2026-12-04T18:32+01:00",
    "channel": "tech"
   }
  ]
