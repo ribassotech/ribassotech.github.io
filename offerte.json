@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:09+01:00",
+ "updated": "2026-12-07T12:34+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B01LQE4ZS6",
+   "name": "Lamicall Supporto Telefono, Dock Telefono - Universale Supporto Cellulare Scrivania per",
+   "price": 9.99,
+   "list_price": 15.99,
+   "discount": 38,
+   "cat": "ricarica",
+   "cat_label": "🔋 Accessori e ricarica",
+   "tag": "supporti",
+   "deal": "low",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/61pQ-xFrfFL._AC_SL1300_.jpg",
+   "link": "https://www.amazon.it/dp/B01LQE4ZS6?tag=ribassotech-21",
+   "ts": "2026-12-07T12:34+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0H6QH3CF1",
    "name": "REDMI 17C 5G, Smartphone 4+128GB, Marrone, Batteria 6000mAh, Ricarica 33W",
