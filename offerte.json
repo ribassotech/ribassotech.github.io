@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:32+01:00",
+ "updated": "2026-12-07T12:09+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0H6QH3CF1",
+   "name": "REDMI 17C 5G, Smartphone 4+128GB, Marrone, Batteria 6000mAh, Ricarica 33W",
+   "price": 162.01,
+   "list_price": 229.9,
+   "discount": 30,
+   "cat": "smartphone",
+   "cat_label": "📱 Smartphone",
+   "tag": "xiaomi",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/71cg-CvgHSL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0H6QH3CF1?tag=ribassotech-21",
+   "ts": "2026-12-07T12:09+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0HR8TWSFD",
    "name": "Cuffie Bluetooth 6.1 Sport, 120 Ore Auricolari Auricolar Bluetooth",
