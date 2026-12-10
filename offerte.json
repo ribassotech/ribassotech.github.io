@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:32+01:00",
+ "updated": "2026-12-10T11:02+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -448,23 +448,6 @@
    "image": "https://m.media-amazon.com/images/I/51ZkILKirLL._AC_SL1500_.jpg",
    "link": "https://www.amazon.it/dp/B0DCN1ZVHP?tag=ribassotech-21",
    "ts": "2026-12-09T12:33+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0HRF28FS7",
-   "name": "Smartwatch Uomo Donna, ChatGPT-AI Assistente Vocale Smart Watch, Orologio",
-   "price": 25.99,
-   "list_price": 99.99,
-   "discount": 74,
-   "cat": "wearable",
-   "cat_label": "⌚ Smartwatch",
-   "tag": "",
-   "deal": "tempo",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/71o6IOsxScL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0HRF28FS7?tag=ribassotech-21",
-   "ts": "2026-12-09T10:33+01:00",
    "channel": "tech"
   }
  ]
