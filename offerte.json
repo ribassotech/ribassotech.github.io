@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:02+01:00",
+ "updated": "2026-12-10T13:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -414,40 +414,6 @@
    "image": "https://m.media-amazon.com/images/I/61Ztappr1HL._AC_SL1500_.jpg",
    "link": "https://www.amazon.it/dp/B0H7VKKQ5X?tag=ribassotech-21",
    "ts": "2026-12-09T14:33+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0833WZ8NT",
-   "name": "Netac 128Go Scheda Micro SD, Scheda di Memoria A1, U3, C10, V30, 4K",
-   "price": 18.14,
-   "list_price": 26.98,
-   "discount": 33,
-   "cat": "storage",
-   "cat_label": "🧩 SSD e memorie",
-   "tag": "microsd",
-   "deal": "min",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/61reR1Z5yAL._AC_SL1430_.jpg",
-   "link": "https://www.amazon.it/dp/B0833WZ8NT?tag=ribassotech-21",
-   "ts": "2026-12-09T12:51+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0DCN1ZVHP",
-   "name": "Caricatore USB C, Presa USB C 20W Ricarica Rapido Spina Type C Carica Adattatore Muro PD",
-   "price": 5.04,
-   "list_price": 8.99,
-   "discount": 44,
-   "cat": "ricarica",
-   "cat_label": "🔋 Accessori e ricarica",
-   "tag": "caricatore",
-   "deal": "low",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/51ZkILKirLL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0DCN1ZVHP?tag=ribassotech-21",
-   "ts": "2026-12-09T12:33+01:00",
    "channel": "tech"
   }
  ]
