@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:32+01:00",
+ "updated": "2026-12-10T19:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -397,23 +397,6 @@
    "image": "https://m.media-amazon.com/images/I/71jWaJk4TFL._AC_UL320_.jpg",
    "link": "https://www.amazon.it/dp/B0DKLDMHYB?tag=ribassotech-21",
    "ts": "2026-12-09T21:53+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0FJ21LLDZ",
-   "name": "Samsung Galaxy A17 5G, 3 anni di Garanzia del produttore, Android 15",
-   "price": 205.0,
-   "list_price": 309.0,
-   "discount": 34,
-   "cat": "smartphone",
-   "cat_label": "📱 Smartphone",
-   "tag": "galaxy",
-   "deal": null,
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/516qx4I8vuL._AC_SL1005_.jpg",
-   "link": "https://www.amazon.it/dp/B0FJ21LLDZ?tag=ribassotech-21",
-   "ts": "2026-12-09T18:32+01:00",
    "channel": "tech"
   }
  ]
