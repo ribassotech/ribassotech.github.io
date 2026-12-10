@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:46+01:00",
+ "updated": "2026-12-10T10:32+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0FGD8D7WH",
+   "name": "OSRAM Lampada LED SMART+ Globe 95 E27 Tunable White",
+   "price": 10.98,
+   "list_price": 14.95,
+   "discount": 27,
+   "cat": "casa",
+   "cat_label": "🏠 Casa smart",
+   "tag": "",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/71jc8jzQ8bL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0FGD8D7WH?tag=ribassotech-21",
+   "ts": "2026-12-10T10:32+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0GGRHTZQ5",
    "name": "Dell 27 Monitor Gaming - SE2726HG, Full HD (1920x1080), 240Hz, Fast IPS",
