@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:33+01:00",
+ "updated": "2026-12-11T18:34+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0GMRS65SD",
+   "name": "Samsung Scheda di Memoria MicroSD T9, 512 GB, Scheda di Memoria per Uso Professionale",
+   "price": 119.99,
+   "list_price": 272.99,
+   "discount": 56,
+   "cat": "storage",
+   "cat_label": "🧩 SSD e memorie",
+   "tag": "microsd",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/71HTt8Hp1ML._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0GMRS65SD?tag=ribassotech-21",
+   "ts": "2026-12-11T18:34+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B08RNLCMM3",
    "name": "Pannello solare per telecamera di sicurezza, pannello solare USB da",
@@ -499,23 +516,6 @@
    "image": "https://m.media-amazon.com/images/I/41oZhBcrJBL._AC_UL320_.jpg",
    "link": "https://www.amazon.it/dp/B0GVP7XY36?tag=ribassotech-21",
    "ts": "2026-12-10T21:53+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0FDQRXJ4Z",
-   "name": "Lefant M2L Plus Robot Aspirapolvere Lavapavimenti con Mappatura, 6000 Pa",
-   "price": 179.99,
-   "list_price": 599.99,
-   "discount": 70,
-   "cat": "casa",
-   "cat_label": "🏠 Casa smart",
-   "tag": "robotaspirapolvere",
-   "deal": "tempo",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/71-n4dr+boL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0FDQRXJ4Z?tag=ribassotech-21",
-   "ts": "2026-12-10T18:32+01:00",
    "channel": "tech"
   }
  ]
