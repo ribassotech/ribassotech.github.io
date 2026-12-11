@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:33+01:00",
+ "updated": "2026-12-11T11:33+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0BVZ6B57J",
+   "name": "Vecys Antenna SMA 868 MHz Cavo Prolunga Antenna 3dBi GSM 3m Cavo RG174 Base Magnetica",
+   "price": 9.99,
+   "list_price": 11.99,
+   "discount": 17,
+   "cat": "ricarica",
+   "cat_label": "🔋 Accessori e ricarica",
+   "tag": "adattatori",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/41BAPwG3sXL._AC_SL1000_.jpg",
+   "link": "https://www.amazon.it/dp/B0BVZ6B57J?tag=ribassotech-21",
+   "ts": "2026-12-11T11:33+01:00",
+   "channel": "lora"
+  },
   {
    "asin": "B0DWFLPMM5",
    "name": "Samsung Memorie MZ-VAP2T0B 9100 PRO SSD Interno da 2TB, Progettato",
