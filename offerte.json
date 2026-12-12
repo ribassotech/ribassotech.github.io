@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:00+01:00",
+ "updated": "2026-12-12T18:02+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -126,23 +126,6 @@
    "link": "https://www.amazon.it/dp/B0GMRS65SD?tag=ribassotech-21",
    "ts": "2026-12-11T18:34+01:00",
    "channel": "tech"
-  },
-  {
-   "asin": "B08RNLCMM3",
-   "name": "Pannello solare per telecamera di sicurezza, pannello solare USB da",
-   "price": 17.14,
-   "list_price": 22.99,
-   "discount": 25,
-   "cat": "casa",
-   "cat_label": "🏠 Casa smart",
-   "tag": "telecamera",
-   "deal": "tempo",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/61yhvxd6uLL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B08RNLCMM3?tag=ribassotech-21",
-   "ts": "2026-12-11T17:33+01:00",
-   "channel": "lora"
   }
  ]
 }
