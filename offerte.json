@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:32+01:00",
+ "updated": "2026-12-12T11:02+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -177,23 +177,6 @@
    "link": "https://www.amazon.it/dp/B0BVZ6B57J?tag=ribassotech-21",
    "ts": "2026-12-11T11:33+01:00",
    "channel": "lora"
-  },
-  {
-   "asin": "B0DWFLPMM5",
-   "name": "Samsung Memorie MZ-VAP2T0B 9100 PRO SSD Interno da 2TB, Progettato",
-   "price": 409.99,
-   "list_price": 749.9,
-   "discount": 45,
-   "cat": "storage",
-   "cat_label": "🧩 SSD e memorie",
-   "tag": "ssd",
-   "deal": "min",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/71Qcs-nm-ZL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0DWFLPMM5?tag=ribassotech-21",
-   "ts": "2026-12-11T10:33+01:00",
-   "channel": "tech"
   }
  ]
 }
