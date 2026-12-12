@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:00+01:00",
+ "updated": "2026-12-12T14:32+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0HSTYX9ZS",
+   "name": "2026 Cuffie Bluetooth 6.1 Sport, Auricolari Bluetooth con 6D Bass Stereo, 120 Ore Cuffie",
+   "price": 29.99,
+   "list_price": 119.99,
+   "discount": 75,
+   "cat": "audio",
+   "cat_label": "🎧 Audio",
+   "tag": "cuffie",
+   "deal": "tempo",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/81nWquA2K5L._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0HSTYX9ZS?tag=ribassotech-21",
+   "ts": "2026-12-12T14:32+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0CGRJ12GM",
    "name": "Meross Termostato WiFi per Caldaia, Termostato Smart con HomeKit, Alexa",
