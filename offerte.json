@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:00+01:00",
+ "updated": "2026-12-12T12:31+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0CGRJ12GM",
+   "name": "Meross Termostato WiFi per Caldaia, Termostato Smart con HomeKit, Alexa",
+   "price": 55.1,
+   "list_price": 69.99,
+   "discount": 21,
+   "cat": "casa",
+   "cat_label": "🏠 Casa smart",
+   "tag": "termostato",
+   "deal": "tempo",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/616yBa87JcL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0CGRJ12GM?tag=ribassotech-21",
+   "ts": "2026-12-12T12:31+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0CLB5YDHQ",
    "name": "Cecotec Deumidificatore BigDry 10000 Expert Connected. 580 W, Serbatoio Estraibile da 6",
