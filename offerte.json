@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:33+01:00",
+ "updated": "2026-12-13T12:32+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B00552K0GM",
+   "name": "Logitech M185 Mouse Wireless, 2,4 GHz con Mini Ricevitore USB - Grigio",
+   "price": 9.02,
+   "list_price": 14.99,
+   "discount": 40,
+   "cat": "input",
+   "cat_label": "🖱 Mouse e tastiere",
+   "tag": "mouse",
+   "deal": "low",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/51WN5aXZWIL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B00552K0GM?tag=ribassotech-21",
+   "ts": "2026-12-13T12:32+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0GS5S4F2B",
    "name": "ELECROW Repeater Meshtastic Solare GPS Pannello 6W 7000mAh IP65",
@@ -295,23 +312,6 @@
    "image": "https://m.media-amazon.com/images/I/81nWquA2K5L._AC_SL1500_.jpg",
    "link": "https://www.amazon.it/dp/B0HSTYX9ZS?tag=ribassotech-21",
    "ts": "2026-12-12T14:32+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0CGRJ12GM",
-   "name": "Meross Termostato WiFi per Caldaia, Termostato Smart con HomeKit, Alexa",
-   "price": 55.1,
-   "list_price": 69.99,
-   "discount": 21,
-   "cat": "casa",
-   "cat_label": "🏠 Casa smart",
-   "tag": "termostato",
-   "deal": "tempo",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/616yBa87JcL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0CGRJ12GM?tag=ribassotech-21",
-   "ts": "2026-12-12T12:31+01:00",
    "channel": "tech"
   }
  ]
