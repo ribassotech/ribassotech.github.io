@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:00+01:00",
+ "updated": "2026-12-13T19:52+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0H4H7PWXM",
+   "name": "REDMI Note 17 5G, Smartphone 6+256GB, Black, Batteria da 7700 mAh",
+   "price": 279.9,
+   "list_price": 399.9,
+   "discount": 30,
+   "cat": "smartphone",
+   "cat_label": "📱 Smartphone",
+   "tag": "xiaomi",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/612Fin0Br4L._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0H4H7PWXM?tag=ribassotech-21",
+   "ts": "2026-12-13T19:52+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0HN1N2P36",
    "name": "2026 Smartwatch Uomo 1,45\", 960mAh Orologio Smartwatch con Chiamate",
