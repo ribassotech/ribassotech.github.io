@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:00+01:00",
+ "updated": "2026-12-14T14:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -397,23 +397,6 @@
    "image": "https://m.media-amazon.com/images/I/71cyWVd1FVL._AC_SL1500_.jpg",
    "link": "https://www.amazon.it/dp/B0HN1N2P36?tag=ribassotech-21",
    "ts": "2026-12-13T18:32+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0HHF8NFL4",
-   "name": "Samsung Galaxy A18, 128GB, Silver [Versione Italiana]",
-   "price": 229.0,
-   "list_price": 289.0,
-   "discount": 21,
-   "cat": "smartphone",
-   "cat_label": "📱 Smartphone",
-   "tag": "galaxy",
-   "deal": "min",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/61m-WUJfZVL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0HHF8NFL4?tag=ribassotech-21",
-   "ts": "2026-12-13T13:43+01:00",
    "channel": "tech"
   }
  ]
