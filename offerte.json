@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:32+01:00",
+ "updated": "2026-12-14T13:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -414,23 +414,6 @@
    "image": "https://m.media-amazon.com/images/I/61m-WUJfZVL._AC_SL1500_.jpg",
    "link": "https://www.amazon.it/dp/B0HHF8NFL4?tag=ribassotech-21",
    "ts": "2026-12-13T13:43+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B00552K0GM",
-   "name": "Logitech M185 Mouse Wireless, 2,4 GHz con Mini Ricevitore USB - Grigio",
-   "price": 9.02,
-   "list_price": 14.99,
-   "discount": 40,
-   "cat": "input",
-   "cat_label": "🖱 Mouse e tastiere",
-   "tag": "mouse",
-   "deal": "low",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/51WN5aXZWIL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B00552K0GM?tag=ribassotech-21",
-   "ts": "2026-12-13T12:32+01:00",
    "channel": "tech"
   }
  ]
