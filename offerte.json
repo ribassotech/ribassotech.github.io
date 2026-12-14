@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:03+01:00",
+ "updated": "2026-12-14T12:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -415,23 +415,6 @@
    "link": "https://www.amazon.it/dp/B00552K0GM?tag=ribassotech-21",
    "ts": "2026-12-13T12:32+01:00",
    "channel": "tech"
-  },
-  {
-   "asin": "B0GS5S4F2B",
-   "name": "ELECROW Repeater Meshtastic Solare GPS Pannello 6W 7000mAh IP65",
-   "price": 94.3,
-   "list_price": 119.99,
-   "discount": 21,
-   "cat": "maker",
-   "cat_label": "🛠 Maker e LoRa",
-   "tag": "meshtastic",
-   "deal": "min",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/71MEOGM1jkL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0GS5S4F2B?tag=ribassotech-21",
-   "ts": "2026-12-13T11:33+01:00",
-   "channel": "lora"
   }
  ]
 }
