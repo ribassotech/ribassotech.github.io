@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:32+01:00",
+ "updated": "2026-12-15T21:57+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,40 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0B9C3ZVHR",
+   "name": "Samsung 990 PRO NVMe M.2 SSD, 1TB, PCIe 4.0, 7.450 MB/s in lettura, 6.900",
+   "price": 238.99,
+   "list_price": 359.9,
+   "discount": 34,
+   "cat": "storage",
+   "cat_label": "🧩 SSD e memorie",
+   "tag": "ssd",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/61Mbrv9AKSL._AC_UL320_.jpg",
+   "link": "https://www.amazon.it/dp/B0B9C3ZVHR?tag=ribassotech-21",
+   "ts": "2026-12-15T21:57+01:00",
+   "channel": "tech"
+  },
+  {
+   "asin": "B0DWFMD52T",
+   "name": "Samsung Memorie MZ-VAP1T0B 9100 PRO SSD Interno da 1TB, Progettato per",
+   "price": 249.0,
+   "list_price": 379.9,
+   "discount": 34,
+   "cat": "storage",
+   "cat_label": "🧩 SSD e memorie",
+   "tag": "ssd",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/71z8qOQshJL._AC_UL320_.jpg",
+   "link": "https://www.amazon.it/dp/B0DWFMD52T?tag=ribassotech-21",
+   "ts": "2026-12-15T21:57+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0DKJPDR2P",
    "name": "Klarstein DryFy Grand Smart 70L - Deumidificatore, WiFi App, Silenzioso, Timer 24h",
