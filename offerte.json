@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:00+01:00",
+ "updated": "2026-12-15T15:30+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -58,5 +58,23 @@
    "label": "🛠 Maker e LoRa"
   }
  ],
- "offers": []
+ "offers": [
+  {
+   "asin": "B0HJ68BP16",
+   "name": "Lenovo IdeaPad Slim 3 14\" Notebook AMD Ryzen 5 125, 16GB RAM, 512GB SSD",
+   "price": 629.0,
+   "list_price": 922.4,
+   "discount": 32,
+   "cat": "pc",
+   "cat_label": "💻 PC e notebook",
+   "tag": "notebook",
+   "deal": "tempo",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/517h55ZDnrL._AC_SL1080_.jpg",
+   "link": "https://www.amazon.it/dp/B0HJ68BP16?tag=ribassotech-21",
+   "ts": "2026-12-15T15:30+01:00",
+   "channel": "tech"
+  }
+ ]
 }
