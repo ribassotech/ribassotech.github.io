@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:00+01:00",
+ "updated": "2026-12-15T15:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -58,40 +58,5 @@
    "label": "🛠 Maker e LoRa"
   }
  ],
- "offers": [
-  {
-   "asin": "B0DWXR9QNH",
-   "name": "GMKtec G3 Ultra Mini PC con Intel 7505 (fino a 3,5 GHz), 16 GB LPDDR4, SSD da 512 GB, 2",
-   "price": 319.96,
-   "list_price": 399.99,
-   "discount": 20,
-   "cat": "pc",
-   "cat_label": "💻 PC e notebook",
-   "tag": "minipc",
-   "deal": null,
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/717Ff-NrsKL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0DWXR9QNH?tag=ribassotech-21",
-   "ts": "2026-12-14T14:57+01:00",
-   "channel": "tv"
-  },
-  {
-   "asin": "B0FWKFRBZM",
-   "name": "Motorola edge 70 5G smartphone 12GB 512GB 50MP ultrasottile 5.99mm PANTONE Gadget Grey",
-   "price": 449.0,
-   "list_price": 799.0,
-   "discount": 44,
-   "cat": "smartphone",
-   "cat_label": "📱 Smartphone",
-   "tag": "",
-   "deal": null,
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/81umuNkJIhL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0FWKFRBZM?tag=ribassotech-21",
-   "ts": "2026-12-14T14:33+01:00",
-   "channel": "tech"
-  }
- ]
+ "offers": []
 }
