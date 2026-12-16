@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:33+01:00",
+ "updated": "2026-12-16T14:33+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0DKLVWZPF",
+   "name": "Amazon Echo Dot Max (ultimo modello) - Altoparlante Alexa con audio",
+   "price": 54.99,
+   "list_price": 129.99,
+   "discount": 58,
+   "cat": "casa",
+   "cat_label": "🏠 Casa smart",
+   "tag": "alexa",
+   "deal": "err",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/71veJ3F9bCL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0DKLVWZPF?tag=ribassotech-21",
+   "ts": "2026-12-16T14:33+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0B9C4DKKG",
    "name": "Samsung 990 PRO 2TB SSD NVMe",
