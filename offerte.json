@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:32+01:00",
+ "updated": "2026-12-16T18:32+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B09X7DMBVF",
+   "name": "SANDISK Extreme PRO 256GB scheda microSDXC + adattatore SD (Velocità",
+   "price": 59.9,
+   "list_price": 86.99,
+   "discount": 31,
+   "cat": "storage",
+   "cat_label": "🧩 SSD e memorie",
+   "tag": "microsd",
+   "deal": "tempo",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/615YdkNEs1L._AC_SL1000_.jpg",
+   "link": "https://www.amazon.it/dp/B09X7DMBVF?tag=ribassotech-21",
+   "ts": "2026-12-16T18:32+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0D8HX38CQ",
    "name": "RUNCCI-YUN 4pcs 5V 30mA 53X30mm Mini Pannelli solari ， epossidico Pannello，Pannello",
