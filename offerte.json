@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:32+01:00",
+ "updated": "2026-12-17T19:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -465,23 +465,6 @@
    "image": "https://m.media-amazon.com/images/I/8133vou6pkL._AC_SL1500_.jpg",
    "link": "https://www.amazon.it/dp/B0D9QMX68D?tag=ribassotech-21",
    "ts": "2026-12-16T19:30+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B09X7DMBVF",
-   "name": "SANDISK Extreme PRO 256GB scheda microSDXC + adattatore SD (Velocità",
-   "price": 59.9,
-   "list_price": 86.99,
-   "discount": 31,
-   "cat": "storage",
-   "cat_label": "🧩 SSD e memorie",
-   "tag": "microsd",
-   "deal": "tempo",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/615YdkNEs1L._AC_SL1000_.jpg",
-   "link": "https://www.amazon.it/dp/B09X7DMBVF?tag=ribassotech-21",
-   "ts": "2026-12-16T18:32+01:00",
    "channel": "tech"
   }
  ]
