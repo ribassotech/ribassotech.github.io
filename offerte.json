@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:00+01:00",
+ "updated": "2026-12-18T07:03+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0F45BXJ1C",
+   "name": "XIAOMI TV F 50, 50 pollici (127 cm), 4K UHD, Smart TV, Fire TV",
+   "price": 279.0,
+   "list_price": 299.0,
+   "discount": 7,
+   "cat": "tv",
+   "cat_label": "📺 TV",
+   "tag": "",
+   "deal": "min",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/61NRW2741qL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0F45BXJ1C?tag=ribassotech-21",
+   "ts": "2026-12-18T07:03+01:00",
+   "channel": "tv"
+  },
   {
    "asin": "B0F1FTB9WF",
    "name": "Edifier ES850NB Cuffie Over Ear Wireless,Rosa",
