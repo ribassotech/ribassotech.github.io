@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:33+01:00",
+ "updated": "2026-12-19T14:33+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0DHLV4P1B",
+   "name": "Videocamera Blink Outdoor 4 (Ultimo modello) - Videocamera di sicurezza smart HD",
+   "price": 24.99,
+   "list_price": 79.99,
+   "discount": 69,
+   "cat": "casa",
+   "cat_label": "🏠 Casa smart",
+   "tag": "",
+   "deal": "min",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/61vNQupyR6L._SL1000_.jpg",
+   "link": "https://www.amazon.it/dp/B0DHLV4P1B?tag=ribassotech-21",
+   "ts": "2026-12-19T14:33+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B07Z5JD3T4",
    "name": "Tapo P100 Presa Smart WiFi 10A 2300W Timer Controllo App Alexa Google",
