@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:00+01:00",
+ "updated": "2026-12-19T18:02+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -381,23 +381,6 @@
    "link": "https://www.amazon.it/dp/B0H9RWS1J7?tag=ribassotech-21",
    "ts": "2026-12-18T18:33+01:00",
    "channel": "tech"
-  },
-  {
-   "asin": "B0F8TSW1WZ",
-   "name": "XIAO ESP32S3 & Wio-SX1262 Kit per Meshtastic & LoRa",
-   "price": 18.95,
-   "list_price": 34.99,
-   "discount": 46,
-   "cat": "maker",
-   "cat_label": "🛠 Maker e LoRa",
-   "tag": "esp32",
-   "deal": null,
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/515mytoqeVL._AC_SL1400_.jpg",
-   "link": "https://www.amazon.it/dp/B0F8TSW1WZ?tag=ribassotech-21",
-   "ts": "2026-12-18T17:32+01:00",
-   "channel": "lora"
   }
  ]
 }
