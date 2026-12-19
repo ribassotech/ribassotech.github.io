@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:32+01:00",
+ "updated": "2026-12-19T12:33+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B07Z5JD3T4",
+   "name": "Tapo P100 Presa Smart WiFi 10A 2300W Timer Controllo App Alexa Google",
+   "price": 8.9,
+   "list_price": 12.99,
+   "discount": 31,
+   "cat": "casa",
+   "cat_label": "🏠 Casa smart",
+   "tag": "presasmart",
+   "deal": "low",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/51JPW5eI-IL._SL1000_.jpg",
+   "link": "https://www.amazon.it/dp/B07Z5JD3T4?tag=ribassotech-21",
+   "ts": "2026-12-19T12:33+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0CGVSLM1C",
    "name": "Google Pixel 8 Pro - Smartphone Android sbloccato con teleobiettivo, batteria con 24 ore",
