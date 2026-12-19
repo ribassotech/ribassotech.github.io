@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:28+01:00",
+ "updated": "2026-12-19T10:32+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0CGVSLM1C",
+   "name": "Google Pixel 8 Pro - Smartphone Android sbloccato con teleobiettivo, batteria con 24 ore",
+   "price": 495.31,
+   "list_price": 762.02,
+   "discount": 35,
+   "cat": "smartphone",
+   "cat_label": "📱 Smartphone",
+   "tag": "pixel",
+   "deal": "tempo",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/71HBgGfmUsL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0CGVSLM1C?tag=ribassotech-21",
+   "ts": "2026-12-19T10:32+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0CK1971VB",
    "name": "Amazon Telecomando vocale Alexa per Fire TV (4ª gen.) | Con comandi per la",
