@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:06+01:00",
+ "updated": "2026-12-20T12:32+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B01MXGQI1F",
+   "name": "HP 200 Mouse Wireless, Tecnologia LED Rosso, Laser fino a 1000 DPI, 3 Pulsanti, Rotella",
+   "price": 8.99,
+   "list_price": 17.99,
+   "discount": 50,
+   "cat": "input",
+   "cat_label": "🖱 Mouse e tastiere",
+   "tag": "mouse",
+   "deal": "low",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/61UYwVC+4xL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B01MXGQI1F?tag=ribassotech-21",
+   "ts": "2026-12-20T12:32+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0H4LD74PC",
    "name": "Lefant M210 Pro Omni Robot Lavapavimenti con Rullo 20.000Pa Nero",
