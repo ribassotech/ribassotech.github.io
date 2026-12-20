@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:33+01:00",
+ "updated": "2026-12-20T21:54+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,40 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0DCW7JKGF",
+   "name": "SanDisk 256GB Ultra Go scheda microSDXC + adattatore SD (per smartphones e",
+   "price": 49.17,
+   "list_price": 61.99,
+   "discount": 21,
+   "cat": "storage",
+   "cat_label": "🧩 SSD e memorie",
+   "tag": "microsd",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/81325TAzETL._AC_UL320_.jpg",
+   "link": "https://www.amazon.it/dp/B0DCW7JKGF?tag=ribassotech-21",
+   "ts": "2026-12-20T21:54+01:00",
+   "channel": "tech"
+  },
+  {
+   "asin": "B0FTSYGNP7",
+   "name": "Samsung Memorie P9 Express Scheda MicroSD, Compatibile con Nintendo Switch",
+   "price": 67.9,
+   "list_price": 140.99,
+   "discount": 52,
+   "cat": "storage",
+   "cat_label": "🧩 SSD e memorie",
+   "tag": "microsd",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/612zyIWigHL._AC_UL320_.jpg",
+   "link": "https://www.amazon.it/dp/B0FTSYGNP7?tag=ribassotech-21",
+   "ts": "2026-12-20T21:54+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0H95FDY39",
    "name": "Ninja CRISPi Friggitrice ad aria, 3,8 l, 2,3 l, 4 in 1: Frittura ad aria, Cottura",
