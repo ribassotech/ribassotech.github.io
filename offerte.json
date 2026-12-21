@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:57+01:00",
+ "updated": "2026-12-21T10:33+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0HSTYX9ZS",
+   "name": "2026 Cuffie Bluetooth 6.1 Sport, Auricolari Bluetooth con 6D Bass Stereo, 120 Ore Cuffie",
+   "price": 25.64,
+   "list_price": 119.99,
+   "discount": 79,
+   "cat": "audio",
+   "cat_label": "🎧 Audio",
+   "tag": "cuffie",
+   "deal": "tempo",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/81nWquA2K5L._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0HSTYX9ZS?tag=ribassotech-21",
+   "ts": "2026-12-21T10:33+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0HSTVJF89",
    "name": "GarageRock Sistemi di Altoparlanti Soundbar per TV, 2026 Nuova 90W 2-in-1",
@@ -448,23 +465,6 @@
    "image": "https://m.media-amazon.com/images/I/61UYwVC+4xL._AC_SL1500_.jpg",
    "link": "https://www.amazon.it/dp/B01MXGQI1F?tag=ribassotech-21",
    "ts": "2026-12-20T12:32+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0H4LD74PC",
-   "name": "Lefant M210 Pro Omni Robot Lavapavimenti con Rullo 20.000Pa Nero",
-   "price": 219.99,
-   "list_price": 499.99,
-   "discount": 56,
-   "cat": "casa",
-   "cat_label": "🏠 Casa smart",
-   "tag": "lavapavimenti",
-   "deal": "tempo",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/71vBTQcC1-L._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0H4LD74PC?tag=ribassotech-21",
-   "ts": "2026-12-20T10:32+01:00",
    "channel": "tech"
   }
  ]
