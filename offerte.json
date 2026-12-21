@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:00+01:00",
+ "updated": "2026-12-21T19:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -448,23 +448,6 @@
    "image": "https://m.media-amazon.com/images/I/71aJpKA7OmL._AC_UL320_.jpg",
    "link": "https://www.amazon.it/dp/B00JF8UIWS?tag=ribassotech-21",
    "ts": "2026-12-20T21:54+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0H95FDY39",
-   "name": "Ninja CRISPi Friggitrice ad aria, 3,8 l, 2,3 l, 4 in 1: Frittura ad aria, Cottura",
-   "price": 109.99,
-   "list_price": 179.99,
-   "discount": 39,
-   "cat": "cucina",
-   "cat_label": "🍳 Elettrodomestici cucina",
-   "tag": "friggitrice",
-   "deal": null,
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/71eyAJ5+gXL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0H95FDY39?tag=ribassotech-21",
-   "ts": "2026-12-20T18:33+01:00",
    "channel": "tech"
   }
  ]
