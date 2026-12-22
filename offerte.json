@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:02+01:00",
+ "updated": "2026-12-22T12:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -92,23 +92,6 @@
    "link": "https://www.amazon.it/dp/B07TDB576G?tag=ribassotech-21",
    "ts": "2026-12-21T12:32+01:00",
    "channel": "tech"
-  },
-  {
-   "asin": "B0CN34Y4B4",
-   "name": "Bingfu 868 MHz Antenna Lora 5 dBi SMA Maschio Base Magnetica Cavo",
-   "price": 13.99,
-   "list_price": 19.99,
-   "discount": 30,
-   "cat": "maker",
-   "cat_label": "🛠 Maker e LoRa",
-   "tag": "lora",
-   "deal": "min",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/51oubmyZcZL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0CN34Y4B4?tag=ribassotech-21",
-   "ts": "2026-12-21T11:33+01:00",
-   "channel": "lora"
   }
  ]
 }
