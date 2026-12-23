@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:00+01:00",
+ "updated": "2026-12-23T11:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -346,23 +346,6 @@
    "image": "https://m.media-amazon.com/images/I/71pWsASD3UL._SL1500_.jpg",
    "link": "https://www.amazon.it/dp/B0G62D7D84?tag=ribassotech-21",
    "ts": "2026-12-22T14:32+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0FV3S8RNN",
-   "name": "JBL Tune 780NC Cuffie Over-Ear Wireless con Bluetooth, Nero",
-   "price": 77.16,
-   "list_price": 129.99,
-   "discount": 41,
-   "cat": "audio",
-   "cat_label": "🎧 Audio",
-   "tag": "cuffie",
-   "deal": null,
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/61t5sTVymTL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0FV3S8RNN?tag=ribassotech-21",
-   "ts": "2026-12-22T10:33+01:00",
    "channel": "tech"
   }
  ]
