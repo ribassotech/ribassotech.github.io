@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:00+01:00",
+ "updated": "2026-12-25T17:33+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0H1FT9HCM",
+   "name": "TNSLAND Scheda di Sviluppo per ESP32 S3 N16R8 DevKitC-1 development board",
+   "price": 13.99,
+   "list_price": 20.7,
+   "discount": 32,
+   "cat": "maker",
+   "cat_label": "🛠 Maker e LoRa",
+   "tag": "esp32",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/71yW1vXf9EL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0H1FT9HCM?tag=ribassotech-21",
+   "ts": "2026-12-25T17:33+01:00",
+   "channel": "lora"
+  },
   {
    "asin": "B0GLYJYVQ5",
    "name": "Cecotec Friggitrice ad Aria 10L Cecofry DuoLevel 10000. 2400W, 2 Cestelli Sovrapposti da",
@@ -347,23 +364,6 @@
    "link": "https://www.amazon.it/dp/B0HC3C2TGC?tag=ribassotech-21",
    "ts": "2026-12-24T18:32+01:00",
    "channel": "tech"
-  },
-  {
-   "asin": "B0DYCVTJP9",
-   "name": "Bingfu Antenna LoRa 868MHz SMA 3.5 dBi + Cavo Micro Coassiale 20cm",
-   "price": 9.99,
-   "list_price": 13.99,
-   "discount": 29,
-   "cat": "maker",
-   "cat_label": "🛠 Maker e LoRa",
-   "tag": "lora",
-   "deal": "min",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/41Wkt0URrgL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0DYCVTJP9?tag=ribassotech-21",
-   "ts": "2026-12-24T17:32+01:00",
-   "channel": "lora"
   }
  ]
 }
