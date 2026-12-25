@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:33+01:00",
+ "updated": "2026-12-25T18:32+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0CDCCZ9K8",
+   "name": "PHILIPS 2300 Macchina Caffè Automatica, 4 bevande, Caraffa LatteGo",
+   "price": 386.99,
+   "list_price": 519.99,
+   "discount": 26,
+   "cat": "cucina",
+   "cat_label": "🍳 Elettrodomestici cucina",
+   "tag": "caffe",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/71qbGYx5YDL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0CDCCZ9K8?tag=ribassotech-21",
+   "ts": "2026-12-25T18:32+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0H1FT9HCM",
    "name": "TNSLAND Scheda di Sviluppo per ESP32 S3 N16R8 DevKitC-1 development board",
