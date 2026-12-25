@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:03+01:00",
+ "updated": "2026-12-25T10:33+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0GLYJYVQ5",
+   "name": "Cecotec Friggitrice ad Aria 10L Cecofry DuoLevel 10000. 2400W, 2 Cestelli Sovrapposti da",
+   "price": 72.99,
+   "list_price": 122.99,
+   "discount": 41,
+   "cat": "cucina",
+   "cat_label": "🍳 Elettrodomestici cucina",
+   "tag": "friggitrice",
+   "deal": "tempo",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/617EdzbuaVL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0GLYJYVQ5?tag=ribassotech-21",
+   "ts": "2026-12-25T10:33+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0GTYJWVPC",
    "name": "Telecomando Vocale Sostitutivo(4 Gen) Compatibile per F1r-e TV St-1ck 2nd",
