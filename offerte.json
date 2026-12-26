@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:33+01:00",
+ "updated": "2026-12-26T18:02+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -109,23 +109,6 @@
    "link": "https://www.amazon.it/dp/B0CDCCZ9K8?tag=ribassotech-21",
    "ts": "2026-12-25T18:32+01:00",
    "channel": "tech"
-  },
-  {
-   "asin": "B0H1FT9HCM",
-   "name": "TNSLAND Scheda di Sviluppo per ESP32 S3 N16R8 DevKitC-1 development board",
-   "price": 13.99,
-   "list_price": 20.7,
-   "discount": 32,
-   "cat": "maker",
-   "cat_label": "🛠 Maker e LoRa",
-   "tag": "esp32",
-   "deal": null,
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/71yW1vXf9EL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0H1FT9HCM?tag=ribassotech-21",
-   "ts": "2026-12-25T17:33+01:00",
-   "channel": "lora"
   }
  ]
 }
