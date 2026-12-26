@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:33+01:00",
+ "updated": "2026-12-26T18:43+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0HJ258W1G",
+   "name": "Amazon Echo Dot (modello 2022), Antracite + Videocamera Mini 2K+ Blink, Bianca",
+   "price": 54.98,
+   "list_price": 134.98,
+   "discount": 59,
+   "cat": "casa",
+   "cat_label": "🏠 Casa smart",
+   "tag": "alexa",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/61LndJS4L5L._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0HJ258W1G?tag=ribassotech-21",
+   "ts": "2026-12-26T18:43+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0CGQ466W8",
    "name": "Samsung Memorie T9 MU-PG1T0B SSD Esterno Portatile da 1TB, USB 3.2 Gen 2x2, 20 Gbps, Nero",
