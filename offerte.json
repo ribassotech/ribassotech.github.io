@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:54+01:00",
+ "updated": "2026-12-27T10:32+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0H5CZHBPG",
+   "name": "Echo Dot (modello 2022) con Alexa+, Antracite + Tapo L900A-5 Striscia LED Smart, 5m",
+   "price": 44.99,
+   "list_price": 64.98,
+   "discount": 31,
+   "cat": "casa",
+   "cat_label": "🏠 Casa smart",
+   "tag": "alexa",
+   "deal": "err",
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/51jcjyXGseL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B0H5CZHBPG?tag=ribassotech-21",
+   "ts": "2026-12-27T10:32+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0BKLSJ3TN",
    "name": "Bosch Termostato ambiente II Smart Home per sistemi di riscaldamento",
