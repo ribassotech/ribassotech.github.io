@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:54+01:00",
+ "updated": "2026-12-29T21:57+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,57 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B0HTCCZ5ND",
+   "name": "Ring Intercom Audio + Amazon Fire TV Stick 4K (ultimo modello)",
+   "price": 113.98,
+   "list_price": 154.98,
+   "discount": 26,
+   "cat": "casa",
+   "cat_label": "🏠 Casa smart",
+   "tag": "firetv",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/51emTo7plTL._AC_UL320_.jpg",
+   "link": "https://www.amazon.it/dp/B0HTCCZ5ND?tag=ribassotech-21",
+   "ts": "2026-12-29T21:57+01:00",
+   "channel": "tv"
+  },
+  {
+   "asin": "B07DPHG521",
+   "name": "Broadlink Smart Home Hub, RM Mini3 Telecomando universale WiFi",
+   "price": 20.39,
+   "list_price": 26.99,
+   "discount": 24,
+   "cat": "ricarica",
+   "cat_label": "🔋 Accessori e ricarica",
+   "tag": "",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/51+b+3TzFqL._AC_UL320_.jpg",
+   "link": "https://www.amazon.it/dp/B07DPHG521?tag=ribassotech-21",
+   "ts": "2026-12-29T21:57+01:00",
+   "channel": "tv"
+  },
+  {
+   "asin": "B0H2FSM8WR",
+   "name": "WD 4 TB Elements Hard disk portatile con connettività USB-C, Nero grafite",
+   "price": 185.99,
+   "list_price": 234.59,
+   "discount": 21,
+   "cat": "storage",
+   "cat_label": "🧩 SSD e memorie",
+   "tag": "harddisk",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/61MaajSpsML._AC_UL320_.jpg",
+   "link": "https://www.amazon.it/dp/B0H2FSM8WR?tag=ribassotech-21",
+   "ts": "2026-12-29T21:57+01:00",
+   "channel": "tv"
+  },
   {
    "asin": "B0C1ZPND7K",
    "name": "NiPoGi AK1PLUS Mini PC Ιntel Celeron N5030 (MAX 3,1GHz)12GB RAM+256GB SSD",
