@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:32+01:00",
+ "updated": "2026-12-29T19:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -414,23 +414,6 @@
    "image": "https://m.media-amazon.com/images/I/617KNikOFOL._AC_UL320_.jpg",
    "link": "https://www.amazon.it/dp/B0CKLKFJGQ?tag=ribassotech-21",
    "ts": "2026-12-28T21:53+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0HT3T6NDR",
-   "name": "Smartwatch Uomo Donna,1.95\" Orologio Smartwatch con Effettua/Risposta Chiamate,140+",
-   "price": 29.99,
-   "list_price": 129.99,
-   "discount": 77,
-   "cat": "wearable",
-   "cat_label": "⌚ Smartwatch",
-   "tag": "",
-   "deal": "tempo",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/61lNIKLpBeL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0HT3T6NDR?tag=ribassotech-21",
-   "ts": "2026-12-28T18:32+01:00",
    "channel": "tech"
   }
  ]
