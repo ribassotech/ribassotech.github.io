@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:00+01:00",
+ "updated": "2026-12-30T18:33+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -59,6 +59,23 @@
   }
  ],
  "offers": [
+  {
+   "asin": "B087DFFJRD",
+   "name": "Samsung T7 Portable SSD - 2 TB - USB 3.2 Gen.2 External SSD Titanium Grey (MU-PC2T0T/WW)",
+   "price": 299.99,
+   "list_price": 599.9,
+   "discount": 50,
+   "cat": "storage",
+   "cat_label": "🧩 SSD e memorie",
+   "tag": "ssd",
+   "deal": null,
+   "prime": false,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/81-KGaD8ExL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.it/dp/B087DFFJRD?tag=ribassotech-21",
+   "ts": "2026-12-30T18:33+01:00",
+   "channel": "tech"
+  },
   {
    "asin": "B0HTCCZ5ND",
    "name": "Ring Intercom Audio + Amazon Fire TV Stick 4K (ultimo modello)",
@@ -210,23 +227,6 @@
    "image": "https://m.media-amazon.com/images/I/61udYeyuZrL._AC_UL320_.jpg",
    "link": "https://www.amazon.it/dp/B0GH6YBZWM?tag=ribassotech-21",
    "ts": "2026-12-29T21:54+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0GL1M8XGQ",
-   "name": "BOTSLAB Videocitofono Impermeabile 2K con Pannello Solare, WiFi a 2,4 GHz",
-   "price": 69.99,
-   "list_price": 99.99,
-   "discount": 30,
-   "cat": "casa",
-   "cat_label": "🏠 Casa smart",
-   "tag": "videocitofono",
-   "deal": null,
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/71F700Eio3L._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0GL1M8XGQ?tag=ribassotech-21",
-   "ts": "2026-12-29T18:32+01:00",
    "channel": "tech"
   }
  ]
