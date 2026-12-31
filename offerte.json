@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:00+01:00",
+ "updated": "2026-12-31T19:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -58,23 +58,5 @@
    "label": "🛠 Maker e LoRa"
   }
  ],
- "offers": [
-  {
-   "asin": "B087DFFJRD",
-   "name": "Samsung T7 Portable SSD - 2 TB - USB 3.2 Gen.2 External SSD Titanium Grey (MU-PC2T0T/WW)",
-   "price": 299.99,
-   "list_price": 599.9,
-   "discount": 50,
-   "cat": "storage",
-   "cat_label": "🧩 SSD e memorie",
-   "tag": "ssd",
-   "deal": null,
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/81-KGaD8ExL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B087DFFJRD?tag=ribassotech-21",
-   "ts": "2026-12-30T18:33+01:00",
-   "channel": "tech"
-  }
- ]
+ "offers": []
 }
