@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:58+01:00",
+ "updated": "2027-01-02T11:00+01:00",
  "categories": [
   {
    "key": "smartphone",
@@ -431,23 +431,6 @@
    "image": "https://m.media-amazon.com/images/I/41-PaHo6p7L._AC_SL1500_.jpg",
    "link": "https://www.amazon.it/dp/B0BQYP84QX?tag=ribassotech-21",
    "ts": "2027-01-01T12:31+01:00",
-   "channel": "tech"
-  },
-  {
-   "asin": "B0HTDN3JMX",
-   "name": "Cuffie Bluetooth 6.1 Sport, Auricolari Bluetooth 120 Ore HiFi Stereo",
-   "price": 26.99,
-   "list_price": 129.99,
-   "discount": 79,
-   "cat": "audio",
-   "cat_label": "🎧 Audio",
-   "tag": "cuffie",
-   "deal": "tempo",
-   "prime": false,
-   "coupon": null,
-   "image": "https://m.media-amazon.com/images/I/71gRHXrVMOL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.it/dp/B0HTDN3JMX?tag=ribassotech-21",
-   "ts": "2027-01-01T10:33+01:00",
    "channel": "tech"
   }
  ]
